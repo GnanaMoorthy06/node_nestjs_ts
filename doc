@@ -1,0 +1,3 @@
+install nestjs global : npm i -g @nestjs/cli
+create project : nest new project-name / nest new .
+run project : npm run start / npm run start:dev
